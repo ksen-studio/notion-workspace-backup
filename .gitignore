@@ -1,0 +1,11 @@
+# everything this script downloads or produces
+backups/
+backup-log.txt
+*.zip
+
+.DS_Store
+__pycache__/
+
+# never commit credentials — only the .example template belongs in git
+.notion-workspace-backup.json
+notion-workspace-backup.json
